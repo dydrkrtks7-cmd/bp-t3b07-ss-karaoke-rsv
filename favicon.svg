@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>용강 룸싸롱 추천 가이드</title>
+  <rect width="64" height="64" rx="13" fill="hsl(343 75% 26%)"/>
+  <path d="M64 0v26L38 0Z" fill="hsl(58 68% 63%)" opacity="0.16"/>
+  <g transform="rotate(270 32 32)"><rect x="14" y="34" width="9" height="16" rx="2" fill="hsl(343 24% 96%)"/><rect x="27" y="26" width="9" height="24" rx="2" fill="hsl(343 24% 96%)"/><rect x="40" y="16" width="9" height="34" rx="2" fill="hsl(58 68% 63%)"/></g>
+</svg>
